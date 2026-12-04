@@ -1,0 +1,16 @@
+# Fichiers compilés Java
+*.class
+bin/
+build/
+out/
+
+# Archives et logs
+*.log
+*.tmp
+
+# Configuration locale de la BDD (si externalisée)
+config.properties
+
+# Fichiers systèmes (Windows / macOS)
+.DS_Store
+Thumbs.db
