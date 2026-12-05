@@ -43,7 +43,7 @@ Tout code intégré au dépôt doit respecter les exigences de qualité logiciel
 
 ## 4. Assurance Qualité et Recette croisée (GitHub Issues)
 
-Une fonctionnalité n'est jamais validée par celui qui l'a développée. Toute la recette est gérée directement via les formulaires d'*Issues* du dépôt (`.github/ISSUE_TEMPLATE/`) :
+Une fonctionnalité n'est jamais validée par celui qui l'a développée. Toute la recette est gérée directement via les formulaires d'*Issues* du dépôt ( sur GitHub, l'onglet Issues $\rightarrow$ New issue de votre dépôt) :
 
 * **Fiches de test (`[Recette] Cas de test croisé`) :** Chaque fonctionnalité livrée doit faire l'objet d'au moins un cas nominal et un cas d'erreur/sécurité (champ vide, valeur négative, stock insuffisant, tentative d'action interdite par le compte SQL `respawn_app`). Le testeur croisé renseigne les résultats et glisse une **capture d'écran** comme preuve avant de cocher le verdict `OK`.
 * **Fiches d'anomalie (`[Bug] Rapport d'anomalie`) :** En cas d'échec d'un test ou lors du débogage de `CalculStatistiquesArena` (Lot 3), une issue `bug` est ouverte. Le développeur y consigne la **cause racine identifiée** et lie la Pull Request corrective avant validation de non-régression par un coéquipier.

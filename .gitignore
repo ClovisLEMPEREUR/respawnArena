@@ -14,3 +14,5 @@ config.properties
 # Fichiers systèmes (Windows / macOS)
 .DS_Store
 Thumbs.db
+
+.backup_local
