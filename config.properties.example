@@ -1,0 +1,8 @@
+# Configuration de connexion à la base de données Respawn Arena
+# Copiez ce fichier en "config.properties" et renseignez les paramètres de votre équipe.
+
+db.host=192.168.X.X
+db.port=33061
+db.name=respawn_arena
+db.user=respawn_app
+db.password=VOTRE_MOT_DE_PASSE_EQUIPE
